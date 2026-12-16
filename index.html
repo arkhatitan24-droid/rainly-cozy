@@ -89,10 +89,9 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:22px}
 <script>
 const WA_NUMBER = "6282316344226"; // WhatsApp cafe
 const menuData = [
-  const menuData = [
   {category:"ESPRESSO BASED",items:[
     {name:"Espresso",price:15000,image:"espresso.jpeg"},
-    {name:"Americano",price:30000,image:"americano.jpeg",desc:"Pilihan flavour orange atau strawberry (+Rp5.000)."},
+    {name:"Americano",price:30000,image:"americano.jpeg",desc:"Pilihan flavour orange atau strawberry (+Rp5.000).",options:[["Original",0],["Orange",5000],["Strawberry",5000]]},
     {name:"Cafe Latte",price:30000,image:"cafe-latte.jpeg"},
     {name:"Cappucino",price:30000,image:"cappucino.jpeg"},
     {name:"Mocha",price:38000,image:"mocha.jpeg"},
@@ -112,7 +111,25 @@ const menuData = [
     {name:"Orange Tea",price:30000,image:"orange-tea.jpeg"}
   ]},
   {category:"SIGNATURE COFFEE",items:[
-    {name:"Rainly Coffee",price:35000,image:"rainly-coffee.jpeg",desc:"Vanilla"}
+    {name:"Rainly Coffee",price:35000,image:"rainly-coffee.jpeg",desc:"Vanilla"},
+    {name:"Kopi Baku Bawa",price:33000,image:"kopi-baku-bawa.jpeg",desc:"Gula Aren"},
+    {name:"Kopi 88",price:35000,image:"kopi-88.jpeg",desc:"Coconut"},
+    {name:"Kopi Pejabat",price:38000,image:"kopi-pejabat.jpeg",desc:"Butterscotch"},
+    {name:"Caramel Macchiato",price:38000,image:"caramel-macchiato.jpeg"}
+  ]},
+  {category:"NON COFFEE",items:[
+    {name:"Red Velvet",price:30000,image:"red-velvet.jpeg"},
+    {name:"Matcha Cihh",price:33000,image:"matcha-cihh.jpeg"},
+    {name:"Regal Milk",price:33000,image:"regal-milk.jpeg"},
+    {name:"Choco Cijen",price:33000,image:"choco-cijen.jpeg"},
+    {name:"Strawberry Fusion",price:33000,image:"strawberry-fusion.jpeg"}
+  ]},
+  {category:"SNACKS",items:[
+    {name:"Roti Segitiga",price:25000,image:"roti-segitiga.jpeg",desc:"Pilihan topping (+Rp5.000).",options:[["Tanpa topping",0],["Dengan topping",5000]]},
+    {name:"Lontar Original",price:28000,image:"lontar-original.jpeg",desc:"Pilihan topping (+Rp5.000).",options:[["Tanpa topping",0],["Dengan topping",5000]]}
+  ]},
+  {category:"ADD-ONS",items:[
+    {name:"Extra Shot",price:5000,image:"extra-shot.jpeg"}
   ]}
 ];
 
