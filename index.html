@@ -128,8 +128,8 @@ const menuData = [
     {name:"Roti Segitiga",price:25000,image:"roti-segitiga.jpeg",desc:"Pilihan topping (+Rp5.000).",options:[["Tanpa topping",0],["Dengan topping",5000]]},
     {name:"Lontar Original",price:28000,image:"lontar-original.jpeg",desc:"Pilihan topping (+Rp5.000).",options:[["Tanpa topping",0],["Dengan topping",5000]]}
   ]},
-  {category:"ADD-ONS",items:[
-    {name:"Extra Shot",price:5000,}
+ {category:"ADD-ONS",items:[
+    {name:"Extra Shot",price:5000,noPhoto:true}
   ]}
 ];
 
@@ -152,17 +152,19 @@ function renderMenu(){
       const card=document.createElement("div");
       card.className="item";
 
-      if(item.image){
-        const photo=document.createElement("img");
-        photo.className="item-photo";
-        photo.src=item.image;
-        photo.alt=item.name;
-        card.appendChild(photo);
-      }else{
-        const placeholder=document.createElement("div");
-        placeholder.className="item-placeholder";
-        placeholder.textContent="Foto menyusul";
-        card.appendChild(placeholder);
+      if(!item.noPhoto){
+        if(item.image){
+          const photo=document.createElement("img");
+          photo.className="item-photo";
+          photo.src=item.image;
+          photo.alt=item.name;
+          card.appendChild(photo);
+        }else{
+          const placeholder=document.createElement("div");
+          placeholder.className="item-placeholder";
+          placeholder.textContent="Foto menyusul";
+          card.appendChild(placeholder);
+        }
       }
 
       const content=document.createElement("div");
